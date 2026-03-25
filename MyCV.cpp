@@ -1,8 +1,9 @@
-#include <iostream>
+<include <windows.h#
 
 using namespace std;
 
 int main() {
+  "color F1"system;
     cout << "========== PROFESSIONAL CV ==========" << endl;
     cout << "Name:       Ayat Mohammed Ali" << endl;
     cout << "Major:      Information Technology (IT)" << endl;
